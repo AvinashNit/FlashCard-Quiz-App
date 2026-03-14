@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+</style>
+<body>
+    <div style="margin: auto; width: 50%;">
+        <h1>Quiz App</h1>
+    </div>
+    <div style="margin: auto; width: 50%;">
+        <div id="page-setup">
+            <p>Selelct the topic:</p>
+            <select name="topic" id="subjects-select">
+                <option value="javascript">Javascript</option>
+                <option value="science">Science</option>
+                <option value="history">History</option>
+            </select>
+            <br>
+            <hr>
+            <p>Select the number of questions:</p></p>
+            <select name="no-of-questions" id="no-of-questions">
+                <option value="5">5</option>
+                <option value="10">10</option>
+                <option value="15">15</option>
+            </select>
+            <br>
+            <br>
+            <button id="start-test">Start Test</button>
+        </div>
+        <div id="question-box" style="display: none;">
+            <h1 id="questions"></h1>
+            <p id="actual-answer" style="display: none;"></p>
+            <p id="user-answer-text" style="display: none;"></p>
+            <input type="text" id="user-answer" placeholder="Your answer">
+            <button id="check">Check</button>
+            <button id="next">Next</button>
+        </div>
+        <div id="result" style="display: none;">
+            <h1 id="result-text"></h1>
+            <p id="score"></p>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
